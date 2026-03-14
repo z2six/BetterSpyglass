@@ -4,7 +4,9 @@
   "package": "net.z2six.betterspyglass.mixin",
   "refmap": "${mod_id}.refmap.json",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "ChunkMapInvoker"
+  ],
   "client": [],
   "server": [],
   "injectors": {

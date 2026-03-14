@@ -3,8 +3,13 @@
   "minVersion": "0.8",
   "package": "net.z2six.betterspyglass.mixin",
   "compatibilityLevel": "JAVA_21",
-  "mixins": [],
+  "mixins": [
+    "ChunkMapMixin"
+  ],
   "client": [
+    "client.CameraMixin",
+    "client.ClientChunkCacheMixin",
+    "client.OptionsMixin"
   ],
   "server": [],
   "injectors": {
